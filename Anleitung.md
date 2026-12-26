@@ -1,8 +1,6 @@
 # ScreenShift
 
-Switch from your desktop setup to the couch with one click.
-
-[English guide](README.en.md)
+[Deutsche Übersicht](README.de.md) · [English guide](README.en.md) · [Download für Windows 11 x64](https://github.com/MeaChrome/ScreenShift/releases/latest)
 
 ScreenShift wechselt auf einem erweiterten Windows-Desktop mit einem Klick die Primäranzeige. Zwei Profile verbinden Bildschirm, Soundausgang und optionale Bildmodi. Die App für Windows 11 x64 benötigt keine Installation und keine Qt-Laufzeit.
 

@@ -1,24 +1,26 @@
 # ScreenShift
 
+**English** · [Deutsch](README.de.md)
+
 Switch from your desktop setup to the couch with one click.
 
-**[Download für Windows 11 x64](https://github.com/MeaChrome/ScreenShift/releases/latest)** · [Deutsche Anleitung](Anleitung.md) · [English guide](README.en.md)
+[**Download for Windows 11 x64**](https://github.com/MeaChrome/ScreenShift/releases/latest) · [Full guide](README.en.md)
 
-Mit einem Klick auf **Wohnzimmer** wird der Fernseher zur Primäranzeige. Auf Wunsch wechseln auch der Ton, die offenen Fenster und der Mauszeiger zum Fernseher. Ein Klick auf **Büro** bringt dich zurück an den Schreibtisch.
+Click **Living room** to make your TV the primary display. Your audio, open windows and mouse pointer can follow. Click **Office** to switch back to your desk.
 
-![ScreenShift mit zwei Beispielprofilen für einen Gaming-Monitor und einen 4K-Fernseher](docs/screenshift.png)
+![ScreenShift showing the Office and Living room profiles for a gaming monitor and a 4K TV](docs/screenshift.png)
 
-## Was du einstellen kannst
+## What you can configure
 
-- **Bild** – Wähle pro Profil die Anzeige, Auflösung, Bildwiederholfrequenz und Windows HDR. ScreenShift zeigt auch den gemeldeten G-Sync- oder FreeSync-Status an.
-- **Sound** – Ordne jedem Profil einen Audioausgang zu. Bei unterstützten Geräten kannst du zwischen Stereo und 5.1 wechseln.
-- **Fenster und Maus** – Verschiebe offene Fenster auf die Primäranzeige, merke dir ihre Positionen für die laufende Sitzung und zentriere den Mauszeiger.
-- **Bedienung** – Wechsle direkt im Fenster oder per Rechtsklick auf das Tray-Symbol. Die Oberfläche unterstützt Deutsch und Englisch und folgt dem Windows-Farbschema.
+- **Display** – Choose a display, resolution, refresh rate and Windows HDR setting for each profile. ScreenShift also shows the G-Sync or FreeSync status reported by the driver.
+- **Sound** – Assign an audio output to each profile. Switch between stereo and 5.1 on supported devices.
+- **Windows and mouse** – Move windows to the primary display, remember their positions for the current session and center the pointer.
+- **Controls** – Switch profiles from the main window or right-click the system tray icon. The interface supports English and German and follows your Windows color settings.
 
-## In drei Schritten starten
+## Quick start
 
-1. Lade das Windows-ZIP unter **Releases** herunter, entpacke es und starte `ScreenShift.exe`. Eine Installation ist nicht nötig.
-2. Schalte beide Anzeigen ein und wähle in Windows **Diese Anzeigen erweitern**.
-3. Öffne das Zahnrad oben rechts, ordne beiden Profilen ihre Geräte zu und klicke auf **Speichern**. Klicke anschließend auf die gewünschte Profilkarte.
+1. Download the Windows ZIP from **Releases**, extract it and run `ScreenShift.exe`. No installation is required.
+2. Turn on both displays and choose **Extend these displays** in Windows.
+3. Click the gear in the upper right. If the interface is in German, select **Allgemein → Sprache → English**. Assign your devices to the two profiles, click **Save**, then click a profile card to switch.
 
-Über den Stift kannst du die Profile umbenennen und das Monitor- oder TV-Symbol wählen. Alle Einstellungen bleiben lokal im Windows-Benutzerkonto.
+Use the pencil on a card to rename the profile or choose a monitor or TV icon. ScreenShift stores settings locally in your Windows account.
