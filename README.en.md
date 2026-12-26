@@ -2,7 +2,7 @@
 
 Switch your Windows 11 primary display and audio output with one click. The native x64 app runs from a single executable without Qt or an installer.
 
-[Deutsche Anleitung](README.md)
+[Download for Windows 11 x64](https://github.com/MeaChrome/ScreenShift/releases/latest) · [Deutsche Anleitung](https://github.com/MeaChrome/ScreenShift/blob/main/Anleitung.md)
 
 ## Set up your profiles
 
